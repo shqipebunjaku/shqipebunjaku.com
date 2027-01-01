@@ -19,7 +19,7 @@ const pageTitles = {
   about: "About Me | Shqipe Bunjaku",
   resume: "Resume | Shqipe Bunjaku",
   testimonials: "Testimonials | Shqipe Bunjaku",
-  writings: "My Writings | Shqipe Bunjaku",
+  writings: "Blog | Shqipe Bunjaku",
   certifications: "Certifications | Shqipe Bunjaku",
   contact: "Contact | Shqipe Bunjaku",
   privacy: "Privacy Policy | Shqipe Bunjaku",
